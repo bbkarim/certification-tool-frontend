@@ -14,7 +14,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-const hostName: string = window.location.hostname;
+const hostName: string = window.location.host;
 
 export const environment = {
   production: true,

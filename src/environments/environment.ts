@@ -19,7 +19,7 @@
 // `ng build --env=prod` then `environment.prod.ts` will be used instead.
 // The list of which env maps to which file can be found in `.angular-cli.json`.
 
-const hostName = window.location.hostname;
+const hostName = window.location.host;
 
 export const environment = {
   production: false,
